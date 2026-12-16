@@ -31,3 +31,4 @@ Spatial Intelligence as a native modality of Multi-Agent AI Systems
 
 What strategies help us unifying language, maps and geospatial cues for a 4 dimensional geospatial construct for AI?
 
+Spatio-Temporal Language Models are the new Domain Specific Language Models for GIS
