@@ -1,0 +1,24 @@
+Spatio-Temporal Language Models 
+Syed, Awase Khirni 
+Copyright 2025-26 Beta ORI Inc. Canada. All Rights Reserved.
+
+In the recent literature, we have seen SpaBERT and GeoLM which inject spatial-relation text or spatial coordinate embeddings and geospatial context
+into BERT-style architectures for easier representation of geo-entities and toponyms for depicting spatial correlations in general LLMs.
+Spatially Aware Information retrieved on the Internet (SPIRIT geo-spirit EU Vth Framework Project) demonstrated 25 years prior that all 
+natural language has spatial contextual references in natural language. The natural language does capture text about geography, but not 
+specific about geometry, topology and time of geography itself. There is semantic-physical mismatch. There is a growing 
+need for new domain-specific language models that architecturally adapt to ingest spatio-temporal tokens illustrating timesteps at locations, coordinates and graph structure 
+and have the ability to reason over them. A need for a new kind of Domain Specific Large Language Model (DSLM) that internalizes the domain's 
+premitive structure which is space, time and topology rather than just ingesting spatial relation text or spatial coordinate embeddings. Spatio-temporal systems generally involve continuous signal,
+non-euclidean spatial structures and hard domain constraints that a text-only domain adaptation cannot close. 
+Imagine we architecturally build a system that does not merely fine-tune on GIS text, but architecturally internalize spatio-temporal primitives as tokens.
+ST-LLM defines timesteps at each location as tokens and leans a spatio-temporal embedding that encodes lcoation and global temporal patterns such as daily and weekly cycles.
+UrbanGPT and related models treat spatio-temporal data as structured tensors and adapt LLM internals such as embeddings, position encodings, attention which are used to preserve spatial and temporal relations. 
+Spatio-Temporal Vision Language Models go further by converting spatial-temporal features into vision, text and time-series modalities and fusiing them inside a vision-language model, this is done to explicitly 
+avoid the failure mode of redugin spatio-temporal prediction to independent temporal tasks. the "domain" is no longer just text vocabulary. It is the data model where
+space, time and their interactions are represented natively. This is why i argue that Spatio-Temporal Language Models (STLMs) are the new Domain-Specific Language Models for GIS and why this
+distinction matters operationally. Instead of text-centric DSLM, we need a natural-language interface and orchestrator for GIS. It translates user intent,decomposes spatial tasks,
+invokes tools such as PostGIS, Python geospatial libraries, and synthesizes results. In addition to this above argument, adding more GIS text to fine tune a dataset cannot teach a model 
+that a road network is a graph that a polygon has an interior or that a temporal signal has periodicity. STLMs encode those priors in tokenization and embedding in more accurate form. This approach 
+of STLM would make it more verifiable when it hands off computation to more deterministic GIS tools and to supervise specialist models. Finally, users can ask a spatio-temporal question in 
+natural language, and the system can route it to the correct spatial data, model and computation. This also paves way to build frameworks for evaluation, benchmarking of STLMs. 
